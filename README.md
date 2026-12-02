@@ -87,5 +87,4 @@ Um alerta não significa necessariamente que ocorreu um ataque. O projeto não r
 Projeto educacional desenvolvido como parte da minha jornada de aprendizado em Análise e Desenvolvimento de Sistemas, com foco em Python, automação e fundamentos de cibersegurança.
 
 ## Prévia do painel
-
-![Painel de Segurança](painel-seguranca.png)
+![Prévia do painel de segurança do Analisador de Logs](painel-seguranca.png)
